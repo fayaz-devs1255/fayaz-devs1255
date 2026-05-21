@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Muhammad Fayaz
 
-<!--
-**fayaz-devs1255/fayaz-devs1255** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior MERN Stack Developer from Pakistan.
+I build responsive UIs with React and backend APIs with Node.js,
+integrated with MongoDB. Focused on writing clean, production-ready code.
 
-Here are some ideas to get you started:
+About Me
+I build scalable webapps with JavaScript and React.js for the frontend,
+powered by Node.js, Express.js, and MongoDB for the backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend Tech
+- JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+- HTML5 & CSS3
+
+Backend & Database Skills
+- Node.js
+- Express.js
+- MongoDB
+- RESTful APIs
+
+Tools & Platforms
+- Git & GitHub (Version Control)
